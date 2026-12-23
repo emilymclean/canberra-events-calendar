@@ -6,7 +6,7 @@ from scraper.gang_gang_scraper import GangGangScraper
 from scraper.smiths_scraper import SmithsAlternativeScraper
 
 scrapers = [
-    #SmithsAlternativeScraper(),
+    SmithsAlternativeScraper(),
     GangGangScraper(),
     DissentScraper(),
     FunTimePonyScraper(),
