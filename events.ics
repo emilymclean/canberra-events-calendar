@@ -825,18 +825,18 @@ LOCATION:76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Smith's Scribblers
-DTSTART;TZID=Australia/Sydney:20270220T123000
-DTEND;TZID=Australia/Sydney:20270220T140000
-UID:smiths-alternative-103913
-LOCATION:76 Alinga St\, Canberra ACT 2601
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Leo Joseph's Blues Piano Sessions
 DTSTART;TZID=Australia/Sydney:20270220T123000
 DTEND;TZID=Australia/Sydney:20270220T140000
 UID:smiths-alternative-86302
+LOCATION:76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smith's Scribblers
+DTSTART;TZID=Australia/Sydney:20270220T123000
+DTEND;TZID=Australia/Sydney:20270220T140000
+UID:smiths-alternative-103913
 LOCATION:76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
@@ -953,6 +953,38 @@ LOCATION:76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lunchulele
+DTSTART;TZID=Australia/Sydney:20270301T123000
+DTEND;TZID=Australia/Sydney:20270301T140000
+UID:smiths-alternative-89609
+LOCATION:76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Canberra Eurosession
+DTSTART;TZID=Australia/Sydney:20270301T160000
+DTEND;TZID=Australia/Sydney:20270301T180000
+UID:smiths-alternative-93096
+LOCATION:76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crafternight
+DTSTART;TZID=Australia/Sydney:20270301T180000
+DTEND;TZID=Australia/Sydney:20270301T203000
+UID:smiths-alternative-94984
+LOCATION:76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smith's Theatre of Horror & Immorality
+DTSTART;TZID=Australia/Sydney:20270301T180000
+DTEND;TZID=Australia/Sydney:20270301T200000
+UID:smiths-alternative-107682
+LOCATION:76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Friday Night Jazz - Free Entry
 DTSTART;TZID=Australia/Sydney:20270108T180000
 DTEND;TZID=Australia/Sydney:20270108T200000
@@ -969,6 +1001,25 @@ LOCATION:Gang Gang Cafe\, Shop 4/2 Frencham Pl\, Downer ACT 2602
 ORGANIZER:Gang Gang Cafe
 URL:https://ganggangcafe.com.au/event/friday-night-jazz-free-entry/2027-01
  -08/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wednesday Trivia
+DTSTART;TZID=Australia/Sydney:20270113T190000
+DTEND;TZID=Australia/Sydney:20270113T210000
+DTSTAMP:20261221T015247Z
+UID:ganggang-10002385-1799866800-1799874000@ganggangcafe.com.au
+CREATED:20260914T235649Z
+DESCRIPTION:Trivia at Gang Gang. \n\n\n\nOn Wednesday night Quiz Meisters 
+ come and host a trivia night for us. We’re talking pop culture\, politic
+ s\, geography\, musical clues\, movie clues\, cryptic clues\, something fo
+ r everyone!  Booking is required\, we fill up quick! Use our booking link 
+ on the website or call us up to book a table inside if you’re keen to ge
+ t quizzy. A cancellation fee is charged if you do not show up to your book
+ ing 🙁 Otherwise you can enjoy regular service outside.
+LAST-MODIFIED:20261221T015247Z
+LOCATION:Gang Gang Cafe\, Shop 4/2 Frencham Pl\, Downer ACT 2602
+ORGANIZER:Gang Gang Cafe
+URL:https://ganggangcafe.com.au/event/wednesday-trivia-2/2027-01-13/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Open Mic Night
