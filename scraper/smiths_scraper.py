@@ -51,7 +51,7 @@ class SmithsAlternativeScraper(Scraper):
             out.add("summary", event["title"])
             out.add("dtstart", dtstart)
             out.add("dtend", dtend)
-            out.add("location", "76 Alinga St, Canberra ACT 2601")
+            out.add("location", "Smiths Alternative, 76 Alinga St, Canberra ACT 2601")
             out.add("status", "CONFIRMED")
             events.append(out)
 
