@@ -1,6 +1,14 @@
 BEGIN:VCALENDAR
 X-WR-CALNAME:Canberra Events Calendar
 BEGIN:VEVENT
+SUMMARY:We're Closed
+DTSTART;TZID=Australia/Sydney:20270102T000000
+DTEND;TZID=Australia/Sydney:20270108T230000
+UID:smiths-alternative-108479
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Summernights
 DTSTART;TZID=Australia/Sydney:20270109T170000
 DTEND;TZID=Australia/Sydney:20270109T210000
@@ -137,6 +145,14 @@ LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mic Knight : SACRED EARS #1
+DTSTART;TZID=Australia/Sydney:20270114T193000
+DTEND;TZID=Australia/Sydney:20270114T213000
+UID:smiths-alternative-108483
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Smith's Scribblers
 DTSTART;TZID=Australia/Sydney:20270115T123000
 DTEND;TZID=Australia/Sydney:20270115T140000
@@ -153,18 +169,18 @@ LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Smith's Scribblers
-DTSTART;TZID=Australia/Sydney:20270116T123000
-DTEND;TZID=Australia/Sydney:20270116T140000
-UID:smiths-alternative-103913
-LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Leo Joseph's Blues Piano Sessions
 DTSTART;TZID=Australia/Sydney:20270116T123000
 DTEND;TZID=Australia/Sydney:20270116T140000
 UID:smiths-alternative-86302
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smith's Scribblers
+DTSTART;TZID=Australia/Sydney:20270116T123000
+DTEND;TZID=Australia/Sydney:20270116T140000
+UID:smiths-alternative-103913
 LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
@@ -569,6 +585,14 @@ LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:WAX Song Circle
+DTSTART;TZID=Australia/Sydney:20270206T120000
+DTEND;TZID=Australia/Sydney:20270206T143000
+UID:smiths-alternative-93539
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Smith's Scribblers
 DTSTART;TZID=Australia/Sydney:20270206T123000
 DTEND;TZID=Australia/Sydney:20270206T140000
@@ -709,6 +733,14 @@ SUMMARY:Riff Raff
 DTSTART;TZID=Australia/Sydney:20270214T120000
 DTEND;TZID=Australia/Sydney:20270214T140000
 UID:smiths-alternative-81350
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sophie Min / Miroslav Bukovsky & Fortuna Trio
+DTSTART;TZID=Australia/Sydney:20270214T150000
+DTEND;TZID=Australia/Sydney:20270214T170000
+UID:smiths-alternative-108462
 LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
@@ -981,6 +1013,30 @@ SUMMARY:Smith's Theatre of Horror & Immorality
 DTSTART;TZID=Australia/Sydney:20270301T180000
 DTEND;TZID=Australia/Sydney:20270301T200000
 UID:smiths-alternative-107682
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crafternoons at Smith's
+DTSTART;TZID=Australia/Sydney:20270303T123000
+DTEND;TZID=Australia/Sydney:20270303T140000
+UID:smiths-alternative-74920
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smith's Scribblers
+DTSTART;TZID=Australia/Sydney:20270303T123000
+DTEND;TZID=Australia/Sydney:20270303T140000
+UID:smiths-alternative-89814
+LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Old Timey Wednesday
+DTSTART;TZID=Australia/Sydney:20270303T160000
+DTEND;TZID=Australia/Sydney:20270303T180000
+UID:smiths-alternative-69082
 LOCATION:Smiths Alternative\, 76 Alinga St\, Canberra ACT 2601
 STATUS:CONFIRMED
 END:VEVENT
